@@ -1,0 +1,48 @@
+.donativo-card {
+  max-width: 420px;
+  margin: 24px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, sans-serif;
+}
+
+.donativo-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.recaudado {
+  color: #111827;
+}
+
+.meta {
+  color: #6b7280;
+}
+
+.barra-fondo {
+  width: 100%;
+  height: 16px;
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra-relleno {
+  height: 100%;
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.porcentaje {
+  margin: 10px 0 0;
+  text-align: right;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #15803d;
+}
