@@ -1,0 +1,12 @@
+            <div class="donativo-card">
+                <div class="donativo-info">
+                    <span class="recaudado"><strong>5.000 €</strong> recaudados</span>
+                    <span class="meta">Meta: 10.000 €</span>
+                </div>
+
+                <div class="barra-fondo" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                    <div class="barra-relleno" style="width: 50%;"></div>
+                </div>
+
+                <p class="porcentaje">50 % completado</p>
+            </div>
