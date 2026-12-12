@@ -86,23 +86,59 @@
 *Muestre el árbol de carpetas y archivos y describa la función de cada uno.*
 
 ```text
-[nombre-del-proyecto]/
-├── index.html
+Modulo1MasterTarea1/
+├── index.html                  # Página principal "El arte de Imaginar"
+├── README.md                   # Documentación del proyecto
+├── .gitignore                  # Archivos ignorados por Git
 ├── css/
-│   └── [estilos].css
-├── js/
-│   └── [script].js
-├── img/
-│   └── [imagenes]
-└── README.md
+│   ├── style.css               # Hoja de estilos principal (vacía por ahora)
+│   └── test.css                # Estilos de la barra de donativos
+├── pages/
+│   ├── artists-pages.html      # Página de artistas
+│   ├── gallery-page.html       # Página de exposición online
+│   ├── model-page.html         # Página modelo
+│   ├── contact-page.html       # Página de contacto
+│   ├── faq-pages.html          # Página de preguntas frecuentes
+│   └── infoBarra.txt           # Fragmento HTML de la barra de progreso de donativos
+├── media/
+│   ├── Mariposa naranja entre orquídeas y rocas.png
+│   ├── composition_ver1.png
+│   ├── imgen_composition.png
+│   ├── Muestrario de colores.png
+│   └── estructura de referencia/   # Material de referencia
+└── scripts/                    # Carpeta vacía (reservada para JavaScript)
 ```
 
 | Archivo / Carpeta | Función |
 |---|---|
-| [index.html] | [Página principal] |
-| [css/...] | [Hojas de estilo] |
-| [js/...] | [Scripts] |
-| [img/...] | [Recursos gráficos] |
+| index.html | Página principal con la portada, el progreso de donativos, la galería, los artistas, los niveles de donativo y el manifiesto. |
+| css/style.css | Hoja de estilos principal. Actualmente vacía. |
+| css/test.css | Estilos de la tarjeta de donativos: contenedor, texto de recaudado/meta, barra de progreso y porcentaje. |
+| pages/*.html | Páginas secundarias con la misma estructura base (nav, título y footer). Enlazan a `../index.html` y a las demás páginas. |
+| pages/infoBarra.txt | Fragmento HTML de la barra de progreso de donativos (5.000 € de 10.000 €, 50 %), para copiar en las páginas. |
+| media/ | Recursos gráficos del proyecto. |
+| scripts/ | Carpeta reservada para JavaScript. Actualmente vacía. |
+
+### 3.1 Registro de cambios
+
+**Versión de la documentación:** commit `5c1cd05` en la rama `docs/plantilla-documentacion`.
+
+| Cambio | Detalle |
+|---|---|
+| Actualización | `index.html` pasó de plantilla vacía a una estructura con secciones de navegación, portada, progreso de donativos, galería, artistas, niveles de donativo, manifiesto y pie de página. Muchos campos aún tienen texto de marcador. |
+| Nuevo | `css/style.css` (vacío) y `css/test.css` con los estilos de la barra de donativos. |
+| Nuevo | `pages/` con cinco páginas secundarias (artistas, galería, modelo, contacto y FAQ) y el fragmento `infoBarra.txt`. |
+| Nuevo | Imágenes en `media/`: la mariposa naranja y `composition_ver1.png`. |
+
+**Pendientes detectados:**
+
+- `css/style.css` no tiene reglas. Los estilos de `index.html` y de las páginas no se aplican todavía.
+- `index.html` y las páginas tienen `src` y `href` vacíos, y textos de marcador (`nombre`, `value`, `title of picture`, `Heading`).
+- El `<h3>` de "ACTUAL / de META" en `index.html` está anidado de forma incorrecta (un `<h3>` dentro de otro).
+- Los campos `mecenas` y `aria-valuemax="12000"` en la barra de progreso de `index.html` necesitan revisión.
+- Las páginas de `pages/` tienen un `<h1>` de marcador en inglés ("Artists Page", "Gallery Page", etc.) y comentarios de plantilla, que conviene limpiar. `model-page.html` no tiene `<h1>`.
+- Todas las páginas usan el mismo `<title>` "El arte de Imaginar". Conviene darles títulos propios.
+- `css/test.css` no está enlazado desde ninguna página todavía.
 
 ---
 
@@ -194,7 +230,6 @@
 ## 10. Accesibilidad y compatibilidad
 
 | Criterio | ¿Cumple? (Sí / No / Parcial) | Observaciones |
-|---|---|---|
 | Textos alternativos en imágenes | [ ] | [Texto] |
 | Contraste de color suficiente | [ ] | [Texto] |
 | Navegación con teclado | [ ] | [Texto] |
