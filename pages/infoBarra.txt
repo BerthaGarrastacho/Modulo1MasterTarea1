@@ -10,3 +10,207 @@
 
                 <p class="porcentaje">50 % completado</p>
             </div>
+
+
+            referencia para la galeria
+            https://platzi.com/blog/crear-una-galeria-de-imagenes-con-solo-css/
+
+
+            referencias a probar en el aparteado de css en el f&a
+            .faq {
+  max-width: 700px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+}
+
+.faq-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 1.25rem;
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-question::after {
+  content: "−";
+}
+
+.faq-answer {
+  padding: 0 1.25rem 1rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+
+/////////
+parent del grid de la pagina de artistas
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.div4 {
+    grid-row-start: 2;
+}
+
+.div5 {
+    grid-row-start: 2;
+}
+
+.div6 {
+    grid-row-start: 2;
+}
+
+.div7 {
+    grid-row-start: 3;
+}
+
+.div8 {
+    grid-row-start: 3;
+}
+
+.div9 {
+    grid-row-start: 3;
+}
+
+.div10 {
+    grid-row-start: 4;
+}
+
+.div11 {
+    grid-row-start: 4;
+}
+
+.div12 {
+    grid-row-start: 4;
+}
+
+.div13 {
+    grid-row-start: 5;
+}
+
+.div14 {
+    grid-row-start: 5;
+}
+
+.div15 {
+    grid-row-start: 5;
+}
+        
+  ==================================================================  
+este es el css de parent-base en la web de rewrds
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+}
+
+.div2 {
+    grid-column-start: 3;
+}
+        
+
+====================================================================
+este el el css del gris de las recompensas en la pag de rewards
+.parent-rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+}
+    
+.div4 {
+    grid-row-start: 2;
+}
+
+.div5 {
+    grid-row-start: 2;
+}
+
+.div6 {
+    grid-row-start: 2;
+}
+
+
+===================================
+.precio::after {
+  content: " " attr(data-moneda);
+}
+ para agregar el simbolo de moneda en page rewards
+
+
+ ++++===================================
+ para convertir los radio buttons en botones visuales
+.grupo-botones {
+  display: flex;
+  gap: 8px;
+}
+
+/* Oculta el radio button manteniendo accesibilidad por teclado */
+.grupo-botones input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Estilo base del botón (label) */
+.grupo-botones label {
+  padding: 10px 20px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  color: #333;
+  cursor: pointer;
+  font-family: sans-serif;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+/* Efecto al pasar el ratón */
+.grupo-botones label:hover {
+  background-color: #eee;
+}
+
+/* Estilo cuando el radio button está seleccionado */
+.grupo-botones input[type="radio"]:checked + label {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+/* Indicador visual al navegar con el tabulador (accesibilidad) */
+.grupo-botones input[type="radio"]:focus-visible + label {
+  outline: 2px solid #0056b3;
+  outline-offset: 2px;
+}
+
